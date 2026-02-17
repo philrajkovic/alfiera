@@ -253,7 +253,7 @@ const resources = {
         "title": "Alchemy of the\nAlps.",
         "items": {
           "0": {
-            "headline": "Morning Glory",
+            "headline": "Morning Magic",
             "desc": "No buffet. Table service only. Hand-churned butter, warm bread, the scent of roasted coffee. The day starts quietly."
           },
           "1": {
